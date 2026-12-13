@@ -71,3 +71,18 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
+## Index
+
+The structure of this web app (Vite + React + TypeScript), by area:
+
+1. `src/pages/Index.tsx — the museum's main page`
+2. `src/pages/NotFound.tsx — 404 page`
+3. `src/components/EntranceHall.tsx — entrance hall section`
+4. `src/components/GuardianVault.tsx — Guardian Vault section`
+5. `src/components/InnovationGallery.tsx — innovation gallery section`
+6. `src/components/MuseumNav.tsx · NavLink.tsx — navigation`
+7. `src/components/ui/ — the shadcn/ui component library`
+8. `src/hooks/ · src/lib/utils.ts — hooks and utilities`
+9. `src/assets/ — guardian-vault.jpg · museum-entrance.jpg · trinity-ai.jpg`
+10. `public/ — favicon.ico · placeholder.svg · robots.txt`
